@@ -1,3 +1,7 @@
+_This project was made during the summer semester of the school year 2025-2026 at TUHH (Hamburg University of Technology, in Germany). I studied there for one semester as an ERASMUS student._
+
+_The following README is what we delivered with the final product._
+
 # Group 9
 
 ## Exploring agents
